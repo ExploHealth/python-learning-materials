@@ -1,0 +1,2 @@
+## Description
+In this train, we'll explore essential terminal commands related to version control using Git. Understanding these commands is crucial for efficiently managing and tracking changes in a codebase.
